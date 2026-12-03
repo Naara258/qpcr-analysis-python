@@ -1,0 +1,17 @@
+group,replicate,gene,ct
+control,1,18S,14.33
+control,1,TARGET,24.09
+control,2,18S,14.31
+control,2,TARGET,24.22
+control,3,18S,14.49
+control,3,TARGET,23.95
+control,4,18S,14.36
+control,4,TARGET,24.31
+treated,1,18S,14.47
+treated,1,TARGET,21.89
+treated,2,18S,14.43
+treated,2,TARGET,22.13
+treated,3,18S,14.57
+treated,3,TARGET,22.1
+treated,4,18S,14.59
+treated,4,TARGET,22.54
